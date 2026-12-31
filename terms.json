@@ -1,0 +1,134 @@
+[
+  {
+    "id": "heat-transfer",
+    "subject": "Physics",
+    "name": { "ar": "انتقال الحرارة", "fr": "Transfert thermique", "en": "Heat transfer" },
+    "descriptions": {
+      "ar": "انتقال الطاقة الحرارية من منطقة أو جسم أعلى حرارة إلى منطقة أو جسم أقل حرارة.",
+      "fr": "Le transfert d'énergie thermique d'une zone ou d'un objet plus chaud vers une zone ou un objet plus froid.",
+      "en": "The movement of thermal energy from a hotter region or object to a cooler one."
+    },
+    "related": ["thermal-conduction", "thermal-energy"]
+  },
+  {
+    "id": "thermal-conduction",
+    "subject": "Physics",
+    "name": { "ar": "التوصيل الحراري", "fr": "Conduction thermique", "en": "Thermal conduction" },
+    "descriptions": {
+      "ar": "انتقال الحرارة عبر مادة أو بين أجسام متلامسة دون انتقال المادة نفسها.",
+      "fr": "Le transfert de chaleur à travers un matériau ou entre des objets en contact, sans déplacement global de matière.",
+      "en": "Heat transfer through a material or between objects in contact without bulk movement of the material."
+    },
+    "related": ["heat-transfer", "thermal-energy"]
+  },
+  {
+    "id": "thermal-energy",
+    "subject": "Physics",
+    "name": { "ar": "الطاقة الحرارية", "fr": "Énergie thermique", "en": "Thermal energy" },
+    "descriptions": {
+      "ar": "طاقة مرتبطة بالحركة العشوائية للجسيمات داخل المادة.",
+      "fr": "L'énergie associée au mouvement désordonné des particules dans une matière.",
+      "en": "Energy associated with the random motion of particles inside matter."
+    },
+    "related": ["heat-transfer", "thermal-conduction"]
+  },
+  {
+    "id": "gravity",
+    "subject": "Physics",
+    "name": { "ar": "الجاذبية", "fr": "Gravitation", "en": "Gravity" },
+    "descriptions": {
+      "ar": "تأثير أو قوة تجذب الأجسام التي لها كتلة نحو بعضها بعضاً.",
+      "fr": "L'attraction entre des objets qui possèdent une masse.",
+      "en": "The attraction between objects that have mass."
+    },
+    "related": ["force", "mass"]
+  },
+  {
+    "id": "force",
+    "subject": "Physics",
+    "name": { "ar": "القوة", "fr": "Force", "en": "Force" },
+    "descriptions": {
+      "ar": "دفع أو سحب يمكن أن يغير حركة جسم أو شكله.",
+      "fr": "Une poussée ou une traction qui peut modifier le mouvement ou la forme d'un objet.",
+      "en": "A push or pull that can change an object's motion or shape."
+    },
+    "related": ["gravity", "mass"]
+  },
+  {
+    "id": "mass",
+    "subject": "Physics",
+    "name": { "ar": "الكتلة", "fr": "Masse", "en": "Mass" },
+    "descriptions": {
+      "ar": "مقدار المادة الموجودة في جسم، وتقاس عادة بالكيلوغرام.",
+      "fr": "La quantité de matière contenue dans un objet, généralement mesurée en kilogrammes.",
+      "en": "The amount of matter in an object, commonly measured in kilograms."
+    },
+    "related": ["gravity", "force"]
+  },
+  {
+    "id": "cell",
+    "subject": "Biology",
+    "name": { "ar": "الخلية", "fr": "Cellule", "en": "Cell" },
+    "descriptions": {
+      "ar": "أصغر وحدة بنيوية ووظيفية أساسية في الكائنات الحية.",
+      "fr": "La plus petite unité structurale et fonctionnelle de base des êtres vivants.",
+      "en": "The smallest basic structural and functional unit of living organisms."
+    },
+    "related": ["photosynthesis", "ecosystem"]
+  },
+  {
+    "id": "photosynthesis",
+    "subject": "Biology",
+    "name": { "ar": "التركيب الضوئي", "fr": "Photosynthèse", "en": "Photosynthesis" },
+    "descriptions": {
+      "ar": "عملية تستخدم فيها النباتات الضوء لتحويل الماء وثاني أكسيد الكربون إلى مواد غذائية وتطلق الأكسجين.",
+      "fr": "Processus par lequel les plantes utilisent la lumière pour transformer l'eau et le dioxyde de carbone en matière nutritive, en libérant de l'oxygène.",
+      "en": "The process in which plants use light to turn water and carbon dioxide into food and release oxygen."
+    },
+    "related": ["cell", "ecosystem"]
+  },
+  {
+    "id": "ecosystem",
+    "subject": "Biology",
+    "name": { "ar": "النظام البيئي", "fr": "Écosystème", "en": "Ecosystem" },
+    "descriptions": {
+      "ar": "مجموعة الكائنات الحية والعناصر غير الحية التي تتفاعل في بيئة واحدة.",
+      "fr": "Ensemble des organismes vivants et des éléments non vivants qui interagissent dans un même environnement.",
+      "en": "A community of living organisms and non-living elements interacting in one environment."
+    },
+    "related": ["cell", "photosynthesis"]
+  },
+  {
+    "id": "molecule",
+    "subject": "Chemistry",
+    "name": { "ar": "الجزيء", "fr": "Molécule", "en": "Molecule" },
+    "descriptions": {
+      "ar": "مجموعة من ذرتين أو أكثر مرتبطة بروابط كيميائية وتكوّن وحدة مستقلة.",
+      "fr": "Un groupe de deux atomes ou plus liés par des liaisons chimiques et formant une unité.",
+      "en": "A group of two or more atoms joined by chemical bonds, forming a unit."
+    },
+    "related": ["atom", "chemical-reaction"]
+  },
+  {
+    "id": "atom",
+    "subject": "Chemistry",
+    "name": { "ar": "الذرة", "fr": "Atome", "en": "Atom" },
+    "descriptions": {
+      "ar": "وحدة أساسية للمادة تتكون من نواة وإلكترونات حولها.",
+      "fr": "Unité fondamentale de la matière composée d'un noyau et d'électrons autour de celui-ci.",
+      "en": "A basic unit of matter made of a nucleus with electrons around it."
+    },
+    "related": ["molecule", "chemical-reaction"]
+  },
+  {
+    "id": "algorithm",
+    "subject": "Computer Science",
+    "name": { "ar": "الخوارزمية", "fr": "Algorithme", "en": "Algorithm" },
+    "descriptions": {
+      "ar": "مجموعة مرتبة ومحددة من الخطوات لحل مشكلة أو تنفيذ مهمة.",
+      "fr": "Une suite ordonnée et définie d'étapes permettant de résoudre un problème ou d'effectuer une tâche.",
+      "en": "A defined sequence of steps used to solve a problem or complete a task."
+    },
+    "related": ["cell", "force"]
+  }
+]

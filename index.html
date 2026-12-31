@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TermoLink helps students connect scientific concepts across Arabic, French and English.">
+  <title>TermoLink — Connect concepts across languages</title>
+ <link rel="icon" type="image/jpeg" href="T.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="TermoLink home">
+      <span class="brand-mark">T</span>
+      <span>Termo<span class="brand-accent">Link</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home" data-section="home">Home</a>
+      <a class="nav-link" href="#search" data-section="search">Description Search</a>
+      <a class="nav-link" href="#comparison" data-section="comparison">Term Comparison</a>
+      <a class="nav-link" href="#sources" data-section="sources">Data Sources</a>
+    </nav>
+    <label class="language-control">
+      <span class="sr-only">Interface language</span>
+      <select id="uiLanguage" aria-label="Interface language">
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="ar">AR</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section class="page-section hero-section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> MULTILINGUAL SCIENCE LEARNING</span>
+        <h1 data-i18n="heroTitle">From your words to <span>scientific knowledge.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">Describe a concept in your own words and discover the scientific terms that connect Arabic, French and English.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#search" data-i18n="startSearching">Start searching <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#comparison" data-i18n="exploreTerms">Explore terms</a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✦</span><span data-i18n="heroNote">A student-friendly prototype for discovering scientific vocabulary.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of connected scientific terminology">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-card art-card-main">
+          <div class="art-card-top"><span class="art-icon">⌘</span><span class="art-tag">SCIENCE / LANGUAGES</span></div>
+          <div class="art-word">Heat Transfer</div>
+          <div class="art-subword" lang="fr">Transfert thermique</div>
+          <div class="art-arabic" lang="ar" dir="rtl">انتقال الحرارة</div>
+          <div class="art-line"></div>
+          <div class="art-pills"><span>EN</span><span>FR</span><span>AR</span></div>
+        </div>
+        <div class="floating-label label-top">Learn <b>↗</b></div>
+        <div class="floating-label label-bottom"><span class="mini-check">✓</span> Connect ideas</div>
+      </div>
+    </section>
+
+    <section class="feature-strip" aria-label="How TermoLink works">
+      <article class="feature-item"><span class="feature-number">01</span><div><h3 data-i18n="featureDescribe">Describe</h3><p data-i18n="featureDescribeText">Explain the concept naturally.</p></div></article>
+      <article class="feature-item"><span class="feature-number">02</span><div><h3 data-i18n="featureDiscover">Discover</h3><p data-i18n="featureDiscoverText">Find related scientific terms.</p></div></article>
+      <article class="feature-item"><span class="feature-number">03</span><div><h3 data-i18n="featureConnect">Connect</h3><p data-i18n="featureConnectText">Compare Arabic, French and English.</p></div></article>
+    </section>
+
+    <section class="page-section content-section" id="search">
+      <div class="section-heading">
+        <div><span class="eyebrow">01 / DISCOVER</span><h2 data-i18n="searchTitle">Describe your concept</h2><p data-i18n="searchSubtitle">Write what you understand. TermBridge will look for the closest descriptions in its local sample dictionary.</p></div>
+        <span class="section-icon">⌕</span>
+      </div>
+      <div class="search-layout">
+        <form class="search-panel panel" id="searchForm">
+          <label for="descriptionInput" data-i18n="descriptionLabel">Your description</label>
+          <textarea id="descriptionInput" rows="5" placeholder="Example: The process where heat moves from a warmer object to a cooler one..." required></textarea>
+          <div class="form-row">
+            <div class="field-group">
+              <label for="searchLanguage" data-i18n="descriptionLanguage">Description language</label>
+              <select id="searchLanguage">
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="ar">العربية</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="subjectFilter" data-i18n="subjectLabel">Subject</label>
+              <select id="subjectFilter">
+                <option value="all">All subjects</option>
+                <option value="Biology">Biology</option>
+                <option value="Physics">Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Earth Science">Earth Science</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="button button-primary" type="submit" data-i18n="searchButton">Find matching terms <span aria-hidden="true">→</span></button>
+            <button class="text-button" type="button" id="clearSearch" data-i18n="clearButton">Clear</button>
+          </div>
+          <div class="example-row"><span data-i18n="tryExample">Try an example:</span><button type="button" class="example-chip" data-example="heat">Heat transfer</button><button type="button" class="example-chip" data-example="cell">Cell</button><button type="button" class="example-chip" data-example="gravity">Gravity</button></div>
+        </form>
+        <aside class="search-aside">
+          <div class="aside-card">
+            <span class="aside-symbol">✳</span><h3 data-i18n="searchTipTitle">Search tip</h3>
+            <p data-i18n="searchTipText">Describe what happens, what it affects, or what it is used for. You do not need to know the scientific term.</p>
+          </div>
+          <div class="notice-card"><strong data-i18n="prototypeNoticeTitle">Prototype notice</strong><p data-i18n="prototypeNoticeText">Similarity is calculated locally using simple word matching. It is not a trained AI model and does not measure scientific correctness.</p></div>
+        </aside>
+      </div>
+      <div class="results-area" id="resultsArea" aria-live="polite">
+        <div class="results-empty"><span class="empty-icon">⌕</span><h3 data-i18n="resultsEmptyTitle">Your results will appear here</h3><p data-i18n="resultsEmptyText">Enter a description above to explore matching scientific terms.</p></div>
+      </div>
+    </section>
+
+    <section class="page-section content-section comparison-section" id="comparison">
+      <div class="section-heading">
+        <div><span class="eyebrow">02 / CONNECT</span><h2 data-i18n="comparisonTitle">Compare scientific terms</h2><p data-i18n="comparisonSubtitle">Choose a concept to view its Arabic, French and English terminology side by side.</p></div>
+        <span class="section-icon">⇄</span>
+      </div>
+      <div class="comparison-toolbar panel">
+        <div class="field-group comparison-select"><label for="termSelect" data-i18n="chooseTerm">Choose a term</label><select id="termSelect"></select></div>
+        <span class="comparison-hint" data-i18n="comparisonHint">Select any term to update the comparison.</span>
+      </div>
+      <div id="comparisonResult" class="comparison-result" aria-live="polite"></div>
+    </section>
+
+    <section class="page-section content-section sources-section" id="sources">
+      <div class="section-heading">
+        <div><span class="eyebrow">03 / TRANSPARENCY</span><h2 data-i18n="sourcesTitle">Data sources & methodology</h2><p data-i18n="sourcesSubtitle">Understand where this sample vocabulary comes from and how the prototype works.</p></div>
+        <span class="section-icon">◎</span>
+      </div>
+      <div class="source-summary-grid">
+        <article class="source-summary panel"><span class="summary-icon">▤</span><strong id="termCount">12</strong><span data-i18n="sampleTerms">Sample terms</span></article>
+        <article class="source-summary panel"><span class="summary-icon">文</span><strong>3</strong><span data-i18n="languagesSupported">Languages supported</span></article>
+        <article class="source-summary panel"><span class="summary-icon">⌂</span><strong data-i18n="localOnly">Local</strong><span data-i18n="processingLabel">Browser-based processing</span></article>
+      </div>
+      <div class="panel table-panel">
+        <div class="table-heading"><div><h3 data-i18n="sourceTableTitle">Reference overview</h3><p data-i18n="sourceTableSubtitle">Suggested references for further validation.</p></div><span class="source-badge">REFERENCE LIST</span></div>
+        <div class="table-scroll"><table><thead><tr><th data-i18n="sourceName">Source</th><th data-i18n="sourceUse">Potential use</th><th data-i18n="sourceLink">Website</th></tr></thead><tbody>
+          <tr><td><strong>Wikidata</strong></td><td data-i18n="wikidataUse">Multilingual labels and concept identifiers</td><td><a href="https://www.wikidata.org/" target="_blank" rel="noopener noreferrer">wikidata.org ↗</a></td></tr>
+          <tr><td><strong>IATE</strong></td><td data-i18n="iateUse">European multilingual terminology</td><td><a href="https://iate.europa.eu/" target="_blank" rel="noopener noreferrer">iate.europa.eu ↗</a></td></tr>
+          <tr><td><strong>UNESCO Thesaurus</strong></td><td data-i18n="unescoUse">Education, science and related vocabulary</td><td><a href="https://vocabularies.unesco.org/" target="_blank" rel="noopener noreferrer">vocabularies.unesco.org ↗</a></td></tr>
+          <tr><td><strong>OpenStax</strong></td><td data-i18n="openstaxUse">Open educational explanations and definitions</td><td><a href="https://openstax.org/" target="_blank" rel="noopener noreferrer">openstax.org ↗</a></td></tr>
+        </tbody></table></div>
+        <p class="source-footnote" data-i18n="sourceFootnote">These are suggested reference resources, not a claim that this prototype's 12 sample entries were imported or verified from them.</p>
+      </div>
+      <div class="method-grid">
+        <article class="method-card"><span class="method-step">01</span><h3 data-i18n="methodOneTitle">Local sample dictionary</h3><p data-i18n="methodOneText">The browser loads 12 example concepts from terms.json. Each entry contains labels and a simplified description in three languages.</p></article>
+        <article class="method-card"><span class="method-step">02</span><h3 data-i18n="methodTwoTitle">Simple similarity</h3><p data-i18n="methodTwoText">The prototype normalizes text, removes common words and compares overlapping keywords. The score is an experimental ranking signal only.</p></article>
+        <article class="method-card"><span class="method-step">03</span><h3 data-i18n="methodThreeTitle">Human review</h3><p data-i18n="methodThreeText">Students should verify definitions and translations with trusted textbooks, teachers and terminology references before relying on a result.</p></article>
+      </div>
+      <div class="transparency-banner"><span>ⓘ</span><p data-i18n="transparencyText"><strong>Be transparent:</strong> this MVP uses a small illustrative dataset and a basic local matching algorithm. Similarity percentage is not model accuracy, confidence, or proof that a term is correct.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">T</span><span>Termo<span class="brand-accent">Link</span></span></a>
+    <p data-i18n="footerText">A student prototype for connecting scientific ideas across languages.</p>
+    <span>Teens in AI Global Challenge 2027 · Improver</span>
+  </footer>
+</body>
+</html>
